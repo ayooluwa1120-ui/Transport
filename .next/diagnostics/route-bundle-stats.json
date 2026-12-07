@@ -1,0 +1,124 @@
+[
+  {
+    "route": "/dashboard",
+    "firstLoadUncompressedJsBytes": 464150,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/3za4lll5wuzft.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/_not-found",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/dashboard/bookedRides",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/dashboard/feedback",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/dashboard/giftedRides",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/dashboard/issueReport",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/dashboard/notifications",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/dashboard/profile",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/dashboard/subscriptions",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  },
+  {
+    "route": "/signup",
+    "firstLoadUncompressedJsBytes": 458697,
+    "firstLoadChunkPaths": [
+      ".next/static/chunks/12zzghlqdi8c5.js",
+      ".next/static/chunks/0uyl-6artxdov.js",
+      ".next/static/chunks/3f59deov-4q1z.js",
+      ".next/static/chunks/3l6_9zknbrs9d.js",
+      ".next/static/chunks/turbopack-2lihmh2pdnr2x.js"
+    ]
+  }
+]

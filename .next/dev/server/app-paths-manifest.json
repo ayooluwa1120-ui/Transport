@@ -1,1 +1,6 @@
-{}
+{
+  "/dashboard/bookRide/page": "app/dashboard/bookRide/page.js",
+  "/dashboard/page": "app/dashboard/page.js",
+  "/page": "app/page.js",
+  "/signup/page": "app/signup/page.js"
+}

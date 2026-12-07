@@ -1,0 +1,7 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 3, "column": 0}, "map": {"version":3,"sources":["file:///workspaces/Transport/app/layout.tsx"],"sourcesContent":["import \"./globals.css\";\n\nexport default function RootLayout({\n\tchildren,\n}: {\n\tchildren: React.ReactNode;\n}) {\n\treturn (\n\t\t<html lang=\"en\">\n\t\t\t<body>{children}</body>\n\t\t</html>\n\t);\n}\n"],"names":["RootLayout","children","lang"],"mappings":";;;;;;;AAEe,SAASA,WAAW,EAClCC,QAAQ,EAGR;IACA,qBACC,8OAAC;QAAKC,MAAK;kBACV,cAAA,8OAAC;sBAAMD;;;;;;;;;;;AAGV"}},
+    {"offset": {"line": 29, "column": 0}, "map": {"version":3,"sources":["file:///workspaces/Transport/node_modules/next/src/server/route-modules/app-page/vendored/rsc/react-jsx-dev-runtime.ts"],"sourcesContent":["module.exports = (\n  require('../../module.compiled') as typeof import('../../module.compiled')\n).vendored['react-rsc']!.ReactJsxDevRuntime\n"],"names":["module","exports","require","vendored","ReactJsxDevRuntime"],"mappings":"AAAAA,OAAOC,OAAO,GACZC,QAAQ,4HACRC,QAAQ,CAAC,YAAY,CAAEC,kBAAkB","ignoreList":[0]}}]
+}
